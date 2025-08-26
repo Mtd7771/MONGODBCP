@@ -1,55 +1,55 @@
-# MongoDB CRUD Operations - Contact Database
+# Node.js Checkpoint Exercises
 
-## 📋 Task Overview
-This project contains all necessary files to complete MongoDB CRUD operations for a contact database as specified in the checkpoint requirements.
+This repository contains 5 Node.js exercises as part of a learning checkpoint.
 
-## 📁 Files Included
-- **mongo_crud_operations.js** - Complete JavaScript script for MongoDB shell
-- **step_by_step_guide.md** - Detailed step-by-step instructions
-- **quick_execution_guide.md** - Quick reference for immediate execution
-- **README.md** - This overview file
+## Exercises Completed:
 
-## 🚀 How to Use
+### 1. hello-world.js
+- **Purpose**: Print "HELLO WORLD" to the console
+- **Run**: `node hello-world.js`
 
-### Prerequisites
-- MongoDB installed and running on your system
-- MongoDB shell (mongosh) or MongoDB Compass
+### 2. server.js
+- **Purpose**: Create a server that runs on port 3000 and responds with HTML
+- **Run**: `node server.js`
+- **Test**: Visit http://localhost:3000 in your browser
 
-### Quick Start
-1. Open your terminal/command prompt
-2. Navigate to this directory
-3. Start MongoDB shell: `mongosh`
-4. Follow the instructions in `quick_execution_guide.md`
+### 3. file-system.js
+- **Purpose**: 
+  - Create "welcome.txt" containing "Hello Node"
+  - Read and console.log data from welcome.txt
+- **Run**: `node file-system.js`
 
-### Detailed Instructions
-For complete step-by-step instructions, see `step_by_step_guide.md`
+### 4. password-generator.js
+- **Purpose**: Generate random passwords using the generate-password package
+- **Dependencies**: `npm install generate-password`
+- **Run**: `node password-generator.js`
 
-## 📊 Operations Performed
-1. ✅ Create database "contact"
-2. ✅ Create collection "contactlist"
-3. ✅ Insert 5 sample documents
-4. ✅ Display all contacts
-5. ✅ Display one person by ID
-6. ✅ Display contacts with age > 18
-7. ✅ Display contacts with age > 18 and "ah" in name
-8. ✅ Update Kefi Seif → Kefi Anis
-9. ✅ Delete contacts under age 5
-10. ✅ Display final contacts list
+### 5. email-sender.js
+- **Purpose**: Send emails using nodemailer package
+- **Dependencies**: `npm install nodemailer`
+- **Run**: `node email-sender.js`
+- **Note**: Requires email configuration:
+  1. Replace "your-email@gmail.com" with your actual email
+  2. Use an app password (not your regular password)
+  3. For Gmail, enable 2-factor authentication and generate an app password
 
-## 📸 Screenshot Guide
-Take screenshots at each major step as indicated in the guides. This will serve as proof of completion for your checkpoint.
+## Installation
+All dependencies are already installed. The package.json file was created with:
+```bash
+npm init -y
+npm install generate-password
+npm install nodemailer
+```
 
-## 🔧 Troubleshooting
-- Ensure MongoDB service is running
-- Check MongoDB connection with: `mongosh --eval "db.runCommand({ping: 1})"`
-- If using MongoDB Compass, import the commands manually
+## Files Created:
+- hello-world.js
+- server.js
+- file-system.js
+- password-generator.js
+- email-sender.js
+- welcome.txt (created by file-system.js)
+- package.json
+- package-lock.json
+- node_modules/ (dependencies)
 
-## 🎓 Learning Outcomes
-After completing this task, you will have hands-on experience with:
-- MongoDB database creation
-- Collection management
-- Document insertion
-- Query operations with filters
-- Update operations
-- Delete operations
-- Complex queries with multiple conditions
+All exercises have been tested and are working correctly!

@@ -1,0 +1,26 @@
+{
+  "name": "mongodb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "file-system.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mtd7771/MONGODBCP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mtd7771/MONGODBCP/issues"
+  },
+  "homepage": "https://github.com/Mtd7771/MONGODBCP#readme",
+  "dependencies": {
+    "generate-password": "^1.7.1",
+    "nodemailer": "^7.0.5"
+  }
+}
